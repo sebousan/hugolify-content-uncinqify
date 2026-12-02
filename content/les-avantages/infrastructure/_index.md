@@ -16,7 +16,7 @@ hero:
 
 {{< brand >}} se base sur le framework open-source Hugolify.
 
-{{< blank_link link="https://www.hugoliy.io" text="En savoir plus sur Hugolify" >}}
+{{< blank_link link="https://www.hugolify.io" text="En savoir plus sur Hugolify" >}}
 
 ## Hugo
 
@@ -24,11 +24,11 @@ Hugo est un générateur de site statique qui permet de créer des sites Web rap
 
 {{< blank_link link="https://gohugo.io" text="En savoir plus sur Hugo" >}}
 
-## Bootstrap
+## Design system
 
-Bootstrap est un framework de développement Web qui permet de créer des sites Web et des applications rapides et facilement. Il fournit des modèles de base de styles et de mise en page, ainsi que des composants prédéfinis pour les éléments courants tels que les boutons, les formulaires et les barres de navigation. Cela facilite la création de sites Web esthétiques et fonctionnels en réduisant la quantité de travail de codage nécessaire. Il est également très responsive, c'est-à-dire qu'il s'adapte automatiquement à la taille de l'écran, ce qui est important pour une bonne expérience utilisateur sur différents types d'écrans. Il est utilisé par de nombreux développeurs pour créer rapidement des sites Web professionnels.
+L’interface de {{< brand >}} repose sur un design system : un ensemble de composants et de variables CSS (couleurs, typographies, espacements) partagés par tous les sites. Il garantit une présentation cohérente, légère et accessible, et permet d’adapter facilement le site à l’identité visuelle de votre cabinet.
 
-{{< blank_link link="https://getbootstrap.com" text="En savoir plus sur Bootstrap" >}}
+{{< blank_link link="https://socle.uncinq.dev" text="En savoir plus sur le design system" >}}
 
 ## Github
 
@@ -42,8 +42,8 @@ Netlify offre une solution simple et efficace pour générer et déployer des si
 
 {{< blank_link link="https://www.netlify.com" text="En savoir plus sur Netlify" >}}
 
-## Decap CMS
+## Sveltia CMS
 
-Decap CMS (anciennement Netlify CMS) est un outil qui permet de gérer facilement le contenu d'un site Web statique directement depuis l'interface de Netlify. Il s'intègre parfaitement avec les sites déployés sur Netlify et offre une interface intuitive pour les utilisateurs qui n'ont pas besoin d'avoir des compétences en développement pour mettre à jour le contenu de leur site Web. Cela permet aux utilisateurs de mettre à jour leur site Web en temps réel sans avoir recours à un développeur, ce qui est très pratique et efficace.
+Sveltia CMS est l’éditeur de contenu qui permet de gérer un site Web statique directement depuis un navigateur, sans compétence technique. Il prend le relais de Netlify CMS et de Decap CMS, avec une interface moderne, rapide, utilisable sur ordinateur comme sur mobile. Chaque modification est enregistrée dans Github, ce qui conserve l’historique du contenu et permet de revenir à une version antérieure.
 
-{{< blank_link link="https://decapcms.org" text="En savoir plus sur Decap CMS" >}}
+{{< blank_link link="https://sveltiacms.app" text="En savoir plus sur Sveltia CMS" >}}

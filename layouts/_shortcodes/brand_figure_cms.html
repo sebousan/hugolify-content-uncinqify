@@ -1,4 +1,4 @@
-{{- $src := .Site.Params.brand.cms.decap | default false -}}
+{{- $src := (.Site.Params.brand.cms.sveltia | default .Site.Params.brand.cms.decap) | default false -}}
 {{- $alt := "" -}}
 {{- $legend := "Accueil" -}}
 {{- $screenshot := true -}}
