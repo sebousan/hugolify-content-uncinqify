@@ -25,19 +25,19 @@ blocks:
         text: Un site Web très rapide pour un accès même avec une connexion faible.
         icon: gauge
       - title: Beaucoup plus sûr
-        text: Pas de piratage, pas de spam, pas de virus…
+        text: Beaucoup moins exposé au piratage, au spam et aux virus.
         icon: shield-check
       - title: Responsive
-        text: Smartphone, tablet, ordinateur portable ou de bureau…
+        text: Smartphone, tablette, ordinateur portable ou de bureau…
         icon: smartphone
       - title: Plus visible sur Google
-        text: Réferencement naturel optimisé grâce aux bonnes pratiques.
+        text: Référencement naturel optimisé grâce aux bonnes pratiques.
         icon: search-check
       - title: Accessible à tous
         text: Rendez votre site Web accessible aux personnes handicapées.
         icon: circle-person-arms-spread
-      - title: Eco-conçu
-        text: Un site Web conçu pour générer qu’une faible émission de carbone.
+      - title: Éco-conçu
+        text: Un site Web conçu pour ne générer qu’une faible émission de carbone.
         icon: tree-deciduous
       - title: Conforme RGPD
         text: Pas de cookie et une approche éthique permettant de s’affranchir des outils Google.

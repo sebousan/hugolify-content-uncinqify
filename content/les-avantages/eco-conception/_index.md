@@ -2,10 +2,10 @@
 isPage: true
 draft: false
 title: Éco-conception
-description: L’éco-conception est un des enjeux des prochaines années, nous vous expliquons pourquoi cette façon de concevoir permet d’avoir des sites Web performant.
+description: L’éco-conception est un des enjeux des prochaines années, nous vous expliquons pourquoi cette façon de concevoir permet d’avoir des sites Web performants.
 hero:
   title: Performance optimale grâce à un site Web éco-conçu
-  text: L’éco-conception est un des enjeux des prochaines années, nous vous expliquons pourquoi cette façon de concevoir permet d’avoir des sites Web performant.
+  text: L’éco-conception est un des enjeux des prochaines années, nous vous expliquons pourquoi cette façon de concevoir permet d’avoir des sites Web performants.
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1758116598/179.Planet_kydicb.svg
 image:

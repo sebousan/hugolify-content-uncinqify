@@ -16,7 +16,7 @@ blocks:
       direction: rtl
     title: Un CMS orienté métier
     text: >-
-      Grâce à son espace d’administration dédié {{< brand_your >}}, la mise à jour de contenu est facilité.
+      Grâce à son espace d’administration dédié {{< brand_your >}}, la mise à jour de contenu est facilitée.
     image:
       src: https://res.cloudinary.com/uncinq/image/upload/v1758116462/123.Website-builder_phc3b0.svg
     cta:
@@ -26,7 +26,7 @@ blocks:
     ui:
       direction: ltr
     title: Performance optimale grâce à un site Web éco-conçu
-    text: L’éco-conception est un des enjeux des prochaines années, nous vous expliquons pourquoi cette façon de concevoir permet d’avoir des sites Web performant et ultra-rapide.
+    text: L’éco-conception est un des enjeux des prochaines années, nous vous expliquons pourquoi cette façon de concevoir permet d’avoir des sites Web performants et ultra-rapides.
     cta:
       text: En savoir plus sur l’éco-conception
       url: /les-avantages/eco-conception/

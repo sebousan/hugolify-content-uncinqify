@@ -2,12 +2,12 @@
 isPage: true
 draft: false
 title: Sécurité maximale
-description: "Les sites Web {{< brand >}} sont sécurisés, parce que ces sites utilisent la technologie Jamstack, il n’y a donc pas de langage serveur, ni de base de données, donc aucun risque de piratage."
+description: "Les sites Web {{< brand >}} sont précompilés (technologie Jamstack) : sans langage serveur ni base de données, ils sont beaucoup moins exposés au piratage qu’un site WordPress."
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116882/377.Account-Protection_beyewm.svg
 hero:
   title: Sécurité maximale
-  text: "Les sites Web {{< brand >}} sont sécurisés, parce que ces sites utilisent la technologie Jamstack, il n’y a donc pas de langage serveur, ni de base de données, donc aucun risque de piratage."
+  text: "Les sites Web {{< brand >}} sont précompilés (technologie Jamstack) : sans langage serveur ni base de données, ils sont beaucoup moins exposés au piratage qu’un site WordPress."
   image:
     src: https://res.cloudinary.com/uncinq/image/upload/v1758116882/377.Account-Protection_beyewm.svg
 ---
