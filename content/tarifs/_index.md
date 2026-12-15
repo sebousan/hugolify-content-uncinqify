@@ -61,7 +61,7 @@ blocks:
           - text: Référencement soigné
             icon: search-check
           - text: Accessible à tous
-            icon: accessibility
+            icon: circle-person-arms-spread
           - text: Conforme au RGPD
             icon: heart
           - text: Eco-conçu
@@ -99,7 +99,7 @@ blocks:
           - text: Référencement soigné
             icon: search-check
           - text: Accessible à tous
-            icon: accessibility
+            icon: circle-person-arms-spread
           - text: Conforme au RGPD
             icon: heart
           - text: Eco-conçu
@@ -139,7 +139,7 @@ blocks:
           - text: Référencement soigné
             icon: search-check
           - text: Accessible à tous
-            icon: accessibility
+            icon: circle-person-arms-spread
           - text: Conforme au RGPD
             icon: heart
           - text: Eco-conçu
@@ -178,7 +178,7 @@ blocks:
       - icon: globe
         title: Multilingue
         text: Site Web en plusieurs langues.
-      - icon: brand:google
+      - icon: chart-column
         title: Statistiques
         text: Accès aux statistiques de votre site Web via Plausible (Conforme RGPD et données en UE).
   

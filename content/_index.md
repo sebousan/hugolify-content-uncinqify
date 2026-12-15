@@ -35,7 +35,7 @@ blocks:
         icon: search-check
       - title: Accessible à tous
         text: Rendez votre site Web accessible aux personnes handicapées.
-        icon: accessibility
+        icon: circle-person-arms-spread
       - title: Eco-conçu
         text: Un site Web conçu pour générer qu’une faible émission de carbone.
         icon: tree-deciduous
