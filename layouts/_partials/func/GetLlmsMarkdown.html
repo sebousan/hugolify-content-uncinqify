@@ -1,0 +1,26 @@
+{{- /* GetLlmsMarkdown
+     A page's Markdown source as llms-full.txt prints it, for the shortcodes
+     of this module's content, which the core leaves unrendered:
+
+     - the brand shortcodes take their value, see
+       func/ReplaceBrandShortcodes.html;
+     - blank_link becomes a Markdown link;
+     - brand_figure_cms goes: a screenshot tells a language model nothing;
+     - any other shortcode is rendered, then stripped of its tags
+       (brand_analytics gives its sentence).
+
+     Params: (string) the Markdown source.
+
+     Returns: string
+*/ -}}
+{{- $text := partial "func/ReplaceBrandShortcodes.html" . -}}
+{{- if in $text "{{<" -}}
+  {{- $text = replaceRE `\{\{<\s*blank_link\s+link="([^"]*)"\s+text="([^"]*)"\s*>\}\}` "[$2]($1)" $text -}}
+  {{- $text = replaceRE `\{\{<\s*blank_link\s+text="([^"]*)"\s+link="([^"]*)"\s*>\}\}` "[$1]($2)" $text -}}
+  {{- $text = replaceRE `\{\{<\s*brand_figure_cms\s*>\}\}\n?` "" $text -}}
+  {{- range findRE `\{\{<[^>]*>\}\}` $text | uniq -}}
+    {{- $rendered := site.Home.RenderString . | plainify | htmlUnescape | strings.TrimSpace -}}
+    {{- $text = replace $text . $rendered -}}
+  {{- end -}}
+{{- end -}}
+{{- return $text -}}

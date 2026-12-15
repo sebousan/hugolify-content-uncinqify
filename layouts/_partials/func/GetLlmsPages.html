@@ -1,0 +1,33 @@
+{{- /*
+  func/GetLlmsPages.html: overrides the core partial so that /llms-full.txt
+  prints the pages of this module without their shortcodes: the Markdown
+  source goes through func/GetLlmsMarkdown.html, the title and the
+  description through func/PrepareData.html. The core leaves shortcodes
+  unrendered on purpose, for documentation sites, whose shortcodes are
+  examples; the shortcodes of these pages are the brand's values.
+
+  Everything else is the core partial as is. Keep it in step with
+  hugolify-theme/v2 (layouts/_partials/func/GetLlmsPages.html).
+
+  Params: (page) a section, or any page.
+
+  Returns: string
+*/ -}}
+{{- $text := "" -}}
+{{- /* The text of the blocks follows the body, as the page shows them: a
+       page built from blocks has no body at all. */ -}}
+{{- $body := slice -}}
+{{- with strings.TrimSpace .RawContent -}}{{- $body = $body | append (partial "func/GetLlmsMarkdown.html" .) -}}{{- end -}}
+{{- with partial "func/GetBlocksText.html" . -}}{{- $body = $body | append . -}}{{- end -}}
+{{- $body = delimit $body "\n\n" -}}
+{{- if and $body (ne .Params.noIndex true) (not .Sitemap.Disable) -}}
+  {{- $text = printf "\n\n---\n\n# %s\n\nSource: %s\n" (partial "func/PrepareData.html" .Title) .Permalink -}}
+  {{- with partial "func/PrepareData.html" .Description | strings.TrimSpace -}}
+    {{- $text = printf "%s\n%s\n" $text . -}}
+  {{- end -}}
+  {{- $text = printf "%s\n%s" $text $body -}}
+{{- end -}}
+{{- range .Pages -}}
+  {{- $text = print $text (partial "func/GetLlmsPages.html" .) -}}
+{{- end -}}
+{{- return $text -}}

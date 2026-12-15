@@ -1,0 +1,27 @@
+{{- /* ReplaceBrandShortcodes
+     The brand shortcodes of this module replaced by their value
+     (params.brand), in a text written in front matter, where Hugo runs no
+     shortcode: `{{< brand >}}`, `{{< brand_email >}}`, `{{< brand_url >}}`,
+     `{{< brand_screenshot_cms >}}`, `{{< brand_your >}}` and
+     `{{< brand_your `of` >}}`.
+
+     Shared by func/PrepareHTML.html, the text a page shows, and
+     func/PrepareData.html, the plain text of titles, meta descriptions,
+     structured data and llms files.
+
+     Params: (string) the text.
+
+     Returns: string
+*/ -}}
+{{- $text := string . -}}
+{{- if in $text "{{<" -}}
+  {{- with site.Params.brand -}}
+    {{- $text = replace $text "{{< brand >}}" (.name | default "") -}}
+    {{- $text = replace $text "{{< brand_email >}}" (.email | default "") -}}
+    {{- $text = replace $text "{{< brand_screenshot_cms >}}" ((.cms.sveltia | default .cms.decap) | default "") -}}
+    {{- $text = replace $text "{{< brand_url >}}" (.url | default "") -}}
+    {{- $text = replace $text "{{< brand_your >}}" (.your.to | default "") -}}
+    {{- $text = replace $text "{{< brand_your `of` >}}" (.your.of | default "") -}}
+  {{- end -}}
+{{- end -}}
+{{- return $text -}}

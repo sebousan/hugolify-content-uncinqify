@@ -1,0 +1,18 @@
+{{- /*
+  func/PrepareData.html: overrides the core partial so that a title, a
+  description or a FAQ question written in front matter may hold the brand
+  shortcodes of this module (`description: "Les sites Web {{< brand >}}…"`),
+  see func/ReplaceBrandShortcodes.html. Without it, the meta description, the
+  Open Graph tags, the structured data and llms-full.txt print the shortcode
+  as is.
+
+  Everything else is the core partial as is. Keep it in step with
+  hugolify-theme/v2 (layouts/_partials/func/PrepareData.html).
+*/ -}}
+{{ return
+  htmlUnescape (
+    plainify (
+      chomp (partial "func/ReplaceBrandShortcodes.html" .)
+    )
+  )
+}}
